@@ -1,0 +1,262 @@
+[
+  {
+    "businessId": "226483xQ",
+    "name": "Tsubaki Japanese Maejo เชียงใหม่",
+    "nameThai": "สึบากิ  แม่โจ้",
+    "nameEnglish": "Tsubaki Japanese Maejo",
+    "branch": "Chiangmai",
+    "type": "Restaurant",
+    "categories": [
+      "Sushi",
+      "Japanese"
+    ],
+    "categoriesThai": [
+      "ซูชิ",
+      "อาหารญี่ปุ่น"
+    ],
+    "rating": 4.06,
+    "ratingCount": 34,
+    "reviewCount": 17,
+    "bookmarkCount": 100,
+    "photoCount": 372,
+    "ratingDistribution": null,
+    "rank": null,
+    "rankOf": null,
+    "rankList": null,
+    "priceRange": "101 - 250 บาท",
+    "priceLevel": 2,
+    "priceMin": 101,
+    "priceMax": 250,
+    "address": "555/, ซอย เทศบาล 22 หนองหาร สันทราย เชียงใหม่",
+    "subDistrict": "หนองหาร",
+    "district": "สันทราย",
+    "province": "เชียงใหม่",
+    "postalCode": "50290",
+    "latitude": 18.891889351391228,
+    "longitude": 99.00760084390642,
+    "neighborhoods": null,
+    "place": null,
+    "openingHours": [
+      {
+        "day": "Sunday",
+        "opens": "11:30",
+        "closes": "21:00"
+      },
+      {
+        "day": "Monday",
+        "opens": "11:30",
+        "closes": "21:00"
+      },
+      {
+        "day": "Tuesday",
+        "opens": "11:30",
+        "closes": "21:00"
+      },
+      {
+        "day": "Wednesday",
+        "opens": "11:30",
+        "closes": "21:00"
+      },
+      {
+        "day": "Thursday",
+        "opens": "11:30",
+        "closes": "21:00"
+      }
+    ],
+    "chain": null,
+    "official": true,
+    "verified": true,
+    "closed": false,
+    "newBusiness": false,
+    "delivery": true,
+    "pickup": true,
+    "sponsored": false,
+    "seats": null,
+    "parking": null,
+    "wifi": null,
+    "creditCards": null,
+    "alcohol": null,
+    "goodForKids": null,
+    "goodForGroups": null,
+    "petFriendly": null,
+    "photoUrl": "https://img.wongnai.com/p/_-x_/2026/07/28/8fd081587a9d45a4be445ff15c299cd1.jpg",
+    "url": "https://www.wongnai.com/restaurants/226483xQ-tsubaki-japanese-maejo-%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88",
+    "searchKeyword": "sushi",
+    "searchLocation": "Chiang Mai",
+    "scrapedAt": "2026-12-15T02:44:02Z"
+  },
+  {
+    "businessId": "277773Lu",
+    "name": "Love Sushi Japanese Food & B.B.Q.",
+    "nameThai": null,
+    "nameEnglish": null,
+    "branch": null,
+    "type": "Restaurant",
+    "categories": [
+      "Sushi",
+      "Japanese"
+    ],
+    "categoriesThai": [
+      "ซูชิ",
+      "อาหารญี่ปุ่น"
+    ],
+    "rating": 3.74,
+    "ratingCount": 17,
+    "reviewCount": 10,
+    "bookmarkCount": 52,
+    "photoCount": 142,
+    "ratingDistribution": null,
+    "rank": null,
+    "rankOf": null,
+    "rankList": null,
+    "priceRange": "101 - 250 บาท",
+    "priceLevel": 2,
+    "priceMin": 101,
+    "priceMax": 250,
+    "address": "41/5 ซอยดอนต้น 3",
+    "subDistrict": "เหมืองแก้ว",
+    "district": "แม่ริม",
+    "province": "เชียงใหม่",
+    "postalCode": null,
+    "latitude": 18.893069068341603,
+    "longitude": 98.97556160733302,
+    "neighborhoods": null,
+    "place": null,
+    "openingHours": [
+      {
+        "day": "Sunday",
+        "opens": "11:00",
+        "closes": "21:30"
+      },
+      {
+        "day": "Tuesday",
+        "opens": "11:00",
+        "closes": "21:30"
+      },
+      {
+        "day": "Wednesday",
+        "opens": "11:00",
+        "closes": "21:30"
+      },
+      {
+        "day": "Thursday",
+        "opens": "11:00",
+        "closes": "21:30"
+      },
+      {
+        "day": "Friday",
+        "opens": "11:00",
+        "closes": "21:30"
+      }
+    ],
+    "chain": null,
+    "official": false,
+    "verified": true,
+    "closed": false,
+    "newBusiness": false,
+    "delivery": true,
+    "pickup": false,
+    "sponsored": false,
+    "seats": null,
+    "parking": null,
+    "wifi": null,
+    "creditCards": null,
+    "alcohol": null,
+    "goodForKids": null,
+    "goodForGroups": null,
+    "petFriendly": null,
+    "photoUrl": "https://img.wongnai.com/p/_-x_/2019/11/16/746e35d0cf354c04bc704e42ece03b7a.jpg",
+    "url": "https://www.wongnai.com/restaurants/277773Lu-love-sushi-japanese-food-b-b-q",
+    "searchKeyword": "sushi",
+    "searchLocation": "Chiang Mai",
+    "scrapedAt": "2026-12-15T02:44:02Z"
+  },
+  {
+    "businessId": "3147983na",
+    "name": "Kinsou Ramen อาหารญี่ปุ่น สันทราย",
+    "nameThai": "คินโซ ราเมง อาหารญี่ปุ่น",
+    "nameEnglish": "Kinsou Ramen Japanese restaurant ",
+    "branch": "สันทราย",
+    "type": "Restaurant",
+    "categories": [
+      "Ramen",
+      "Sushi",
+      "Japanese"
+    ],
+    "categoriesThai": [
+      "ราเมง",
+      "ซูชิ",
+      "อาหารญี่ปุ่น"
+    ],
+    "rating": 5,
+    "ratingCount": 6,
+    "reviewCount": 2,
+    "bookmarkCount": 0,
+    "photoCount": 55,
+    "ratingDistribution": null,
+    "rank": null,
+    "rankOf": null,
+    "rankList": null,
+    "priceRange": "101 - 250 บาท",
+    "priceLevel": 2,
+    "priceMin": 101,
+    "priceMax": 250,
+    "address": "516, ม.1 สันทรายหลวง สันทราย เชียงใหม่",
+    "subDistrict": "สันทรายหลวง",
+    "district": "สันทราย",
+    "province": "เชียงใหม่",
+    "postalCode": "50210",
+    "latitude": 18.838812901287803,
+    "longitude": 99.04301991686225,
+    "neighborhoods": null,
+    "place": null,
+    "openingHours": [
+      {
+        "day": "Sunday",
+        "opens": "11:00",
+        "closes": "21:00"
+      },
+      {
+        "day": "Monday",
+        "opens": "11:00",
+        "closes": "21:00"
+      },
+      {
+        "day": "Tuesday",
+        "opens": "11:00",
+        "closes": "21:00"
+      },
+      {
+        "day": "Wednesday",
+        "opens": "11:00",
+        "closes": "21:00"
+      },
+      {
+        "day": "Thursday",
+        "opens": "11:00",
+        "closes": "21:00"
+      }
+    ],
+    "chain": null,
+    "official": true,
+    "verified": false,
+    "closed": false,
+    "newBusiness": false,
+    "delivery": true,
+    "pickup": false,
+    "sponsored": false,
+    "seats": null,
+    "parking": null,
+    "wifi": null,
+    "creditCards": null,
+    "alcohol": null,
+    "goodForKids": null,
+    "goodForGroups": null,
+    "petFriendly": null,
+    "photoUrl": "https://img.wongnai.com/p/_-x_/2025/12/31/768a71ea0b5246e9b9d292d993924dbc.jpg",
+    "url": "https://www.wongnai.com/restaurants/3147983na-kinsou-ramen-%E0%B8%AD%E0%B8%B2%E0%B8%AB%E0%B8%B2%E0%B8%A3%E0%B8%8D%E0%B8%B5%E0%B9%88%E0%B8%9B%E0%B8%B8%E0%B9%88%E0%B8%99-%E0%B8%AA%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%B2%E0%B8%A2",
+    "searchKeyword": "sushi",
+    "searchLocation": "Chiang Mai",
+    "scrapedAt": "2026-12-15T02:44:02Z"
+  }
+]
